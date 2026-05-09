@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envaudit-cli"
+version = "0.1.0"
+description = "Audit dotenv files against a required-key schema."
+authors = [{ name = "Bram Richter" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+envaudit = "envaudit:main"
+
+[tool.setuptools]
+py-modules = ["envaudit"]
